@@ -1,0 +1,51 @@
+2026-05-29 15:46:17                     [main]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 15:46:19                     [main]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 15:46:19                     [main]                     INFO                      tests.LoginTest                     - Title is not empty
+2026-05-29 15:46:19                     [main]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 15:46:21                     [main]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 15:46:23                     [main]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 15:46:23                     [main]                     INFO                      tests.LoginTest                     - Logo displayed
+2026-05-29 15:46:24                     [main]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 15:46:26                     [main]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 15:46:28                     [main]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 15:46:32                     [main]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 15:46:35                     [main]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 15:46:37                     [main]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 15:47:01                     [main]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:14:46                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:14:46                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:14:47                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:17:28                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:17:28                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:17:28                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:17:30                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:17:30                     [TestNG-test-Login Tests-1]                     INFO                      tests.LoginTest                     - Title is not empty
+2026-05-29 16:17:31                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:17:31                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:17:31                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:17:32                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:17:33                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:17:33                     [TestNG-test-Login Tests-1]                     INFO                      tests.LoginTest                     - Logo displayed
+2026-05-29 16:17:33                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:17:35                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:17:55                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:32:08                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:32:08                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:32:08                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:32:10                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:32:10                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:32:10                     [TestNG-test-Login Tests-1]                     INFO                      tests.LoginTest                     - Title is not empty
+2026-05-29 16:32:10                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:32:11                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:32:11                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:32:12                     [TestNG-test-Login Tests-1]                     INFO                      tests.LoginTest                     - Logo displayed
+2026-05-29 16:32:12                     [TestNG-test-Login Tests-1]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:32:15                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:32:19                     [TestNG-test-Login Tests-2]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:32:33                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:32:34                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:32:36                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:32:59                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Session closed
+2026-05-29 16:33:00                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Browser launched
+2026-05-29 16:33:02                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - URL opened
+2026-05-29 16:33:25                     [TestNG-test-Login Tests-3]                     INFO                      base.BaseTest                     - Session closed
