@@ -7,7 +7,7 @@ import org.openqa.selenium.WebElement;
 import utils.WaitUntils;
 
 public class BasePage {
-
+// wait methods
     protected WebDriver driver;
 
     public BasePage() {
